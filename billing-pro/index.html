@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billing Pro — Desktop Billing, Invoicing &amp; Inventory</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #f4f6fb;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: #ffffff;
+      padding: 64px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 12px; font-size: 2.2rem; }
+    header p { margin: 0 auto 24px; max-width: 640px; font-size: 1.1rem; color: #e2e8f0; }
+    .btn {
+      display: inline-block;
+      background: #ffffff;
+      color: #1d4ed8;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn:hover { background: #eff6ff; }
+    main { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    .card {
+      background: #ffffff;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+      margin-bottom: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 16px;
+    }
+    .feature {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .feature h3 { margin: 0 0 8px; font-size: 1.05rem; color: #0f172a; }
+    .feature p { margin: 0; font-size: 0.95rem; color: #475569; }
+    a { color: #1d4ed8; }
+    footer { text-align: center; padding: 28px 20px; color: #64748b; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Billing Pro</h1>
+  <p>An offline-first Windows desktop billing, invoicing, and inventory application — with optional Google Drive backup and cross-device sync.</p>
+  <a class="btn" href="https://maqboolsafiya.github.io/billing-pro/privacy-policy.html">View Privacy Policy</a>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Purpose of Billing Pro</h2>
+    <p>
+      <strong>Billing Pro</strong> is a desktop business management application developed by <strong>Maqbool Safiya</strong>. It helps small businesses create and manage bills, expenses, challans, quotations, returns, inventory, party ledgers, and cash/bank reports locally on Windows using an embedded SQLite database.
+    </p>
+    <div class="grid">
+      <div class="feature">
+        <h3>Bills, Quotations &amp; Challans</h3>
+        <p>Create, track, and manage sales invoices, delivery challans, quotations, and returns offline.</p>
+      </div>
+      <div class="feature">
+        <h3>Inventory &amp; Ledgers</h3>
+        <p>Track stock levels, party ledgers, expenses, and cash/bank balances in one local workspace.</p>
+      </div>
+      <div class="feature">
+        <h3>PDF &amp; Excel Reports</h3>
+        <p>Export detailed PDF and Excel reports for bills, expenses, inventory, ledgers, and dashboard summaries.</p>
+      </div>
+      <div class="feature">
+        <h3>Optional Google Drive Sync</h3>
+        <p>Keep local manual backup/restore, or optionally connect Google Drive for two-way sync across your devices.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>How Google Sign-In &amp; Google Drive Are Used</h2>
+    <p>Billing Pro works offline by default. Connecting a Google account is optional and is used only when you enable Google Drive backup and sync:</p>
+    <ul>
+      <li><strong>Google Drive App Data scope (<code>drive.appdata</code>):</strong> Stores and syncs Billing Pro application data inside your hidden, app-specific Google Drive <code>appDataFolder</code>.</li>
+      <li><strong>Google Drive File scope (<code>drive.file</code>):</strong> Accesses only the specific backup or export files created or opened by Billing Pro in your Google Drive. The app cannot read or modify unrelated Drive files.</li>
+    </ul>
+    <p>Billing Pro does not operate a developer-owned server and does not store your business records on external servers controlled by the developer.</p>
+  </section>
+
+  <section class="card">
+    <h2>Legal &amp; Contact</h2>
+    <p>
+      <strong>Privacy Policy:</strong>
+      <a href="https://maqboolsafiya.github.io/billing-pro/privacy-policy.html">https://maqboolsafiya.github.io/billing-pro/privacy-policy.html</a>
+    </p>
+    <p>
+      <strong>Developer:</strong> Maqbool Safiya<br>
+      <strong>Location:</strong> Jamnagar, Gujarat, India<br>
+      <strong>Support Email:</strong> <a href="mailto:smsipiya@gmail.com">smsipiya@gmail.com</a>
+    </p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Maqbool Safiya · Billing Pro ·
+  <a href="https://maqboolsafiya.github.io/">About Me</a> ·
+  <a href="https://maqboolsafiya.github.io/billing-pro/privacy-policy.html">Privacy Policy</a>
+</footer>
+
+</body>
+</html>
